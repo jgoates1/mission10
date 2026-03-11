@@ -3,6 +3,8 @@ namespace mission10.Models;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
+// this is the bowler class that contains all that we need from that table
+
 public class Bowler
 {
     [Key]

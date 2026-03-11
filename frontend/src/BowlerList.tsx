@@ -4,6 +4,8 @@ import type { Bowler } from './types'; //importing from Typescript definition
 function BowlerList() {
     const [bowlers, setBowlers] = useState<Bowler[]>([]);
 
+    // use effect collects the api json
+
     useEffect(() => {
         const fetchBowlers = async () => {
           const response = await fetch('http://localhost:5005/Bowler'); 
@@ -14,7 +16,7 @@ function BowlerList() {
         fetchBowlers();
       }, []); // The empty array [] means "only run this once when the component loads"
 
-    
+    // this is my table dynamically made through .map
     return (
         <>
             <br />

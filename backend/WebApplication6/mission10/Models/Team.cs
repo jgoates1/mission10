@@ -2,6 +2,8 @@ namespace mission10.Models;
 
 using System.ComponentModel.DataAnnotations;
 
+// same as the bowler table but just for the team table
+
 public class Team
 {
     [Key]

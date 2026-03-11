@@ -32,6 +32,7 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
+// use the cors policy which allows any ports to be used
 app.UseCors("CorsPolicy");
 
 app.UseAuthorization();
